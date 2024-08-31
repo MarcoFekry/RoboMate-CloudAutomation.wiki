@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://1drv.ms/i/s!Agmd1-sdw98kkvRw_-o4557he00vDg?e=ODeMnj" alt="Demo Image" />
-</p>
 
 <p align="center">
 RoboMate Cloud Automation                  
