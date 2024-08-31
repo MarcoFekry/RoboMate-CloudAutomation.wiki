@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./RoboMate-Logo.png" alt="Demo Image" />
+  <img src="[./RoboMate-Logo.png](https://1drv.ms/i/s!Agmd1-sdw98kkvRw_-o4557he00vDg?e=ODeMnj)" alt="Demo Image" />
 </p>
 
 <p align="center">
